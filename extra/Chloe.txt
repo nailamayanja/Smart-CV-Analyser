@@ -1,0 +1,30 @@
+Chloe Carter  
+Email: chloe@gmail.com | Location: London, UK
+
+EDUCATION:
+1st class BSc (Hons) Biomedical Sciences - University of Sheffield (2016 - 2020)
+MSc Data Science - University of Birmingham (2021 - 2023)
+Thesis: Predictive modelling for public health metrics using R
+
+SUMMARY:
+
+Data Analyst with a Master's in Data Science with a background in biomedical sciences with a passion for turning data and technology
+Experienced in statistical analysis, reporting, and data visualisation.
+
+EXPERIENCE:
+
+HealthCheck Analytics – Data Analyst  Mar 2024 – Present  
+• Conducted data analysis using R, Excel, and Tableau  
+• Delivered insights on patient satisfaction trends across NHS sites  
+• Built interactive dashboards and automated reports  
+• Worked with cross-disciplinary health research teams
+
+Sky Research Group – Research Intern  
+July 2018 – Feb 2019 
+• Used MATLAB for modeling survey response data  
+• Assisted in survey design and cleaned large datasets  
+• Delivered weekly progress summaries to project leads  
+
+TECHNICAL SKILLS
+
+R (Advanced), MATLAB (Intermediate), Excel, Tableau, SPSS, SQL (basic)  

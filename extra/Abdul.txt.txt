@@ -1,0 +1,27 @@
+Abdul Hassan  
+Email: abdul@outlook.com | Location: Glassgow, UK
+EDUCATION: University of Manchester - BSc Computer Science (2018 - 2021)  
+
+Summary:
+Software Engineer with 2.5 years of experience in backend and frontend development and SQL databases.
+Motivated by software development and scalable system design.
+
+EXPERIENCE:
+
+Microsoft – Software Engineer (Jan 2023 - Present)
+• Designed and developed microservices using Java and Spring Boot  
+• Integrated APIs with Azure cloud infrastructure  
+• Completed unit and integration tests   
+• Collaborated with cross-functional teams using Agile methodology
+
+KPMG – Data Analyst (Sept 2021 – Dec 2022)  
+• Used Python and SQL to clean, transform, and analyse client data  
+• Built dashboards using Power BI for financial reporting  
+• Completed monthly reporting tasks using Python scripts  
+• Collaborated with clients to interpret technical data needs
+
+TECHNICAL SKILLS:
+
+Java (Advanced), Python (Advanced), SQL (Intermediate), Git (Intermediate)
+Languages: English (Native), Arabic (Fluent), French (Beginner)
+

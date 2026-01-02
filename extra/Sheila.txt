@@ -1,0 +1,32 @@
+Sheila Jennings  
+Email: sheilajennings@yahoo.co.uk | Location: Newcastle, UK
+
+EDUCATION: University of Bristol - 2:1 in BSC Software Engineering (2017 - 2021)
+
+PROFILE
+Junior Front-End Developer with a UI/UX experience strong foundation in HTML/CSS, JavaScript, and modern frameworks.
+Innovative problem-solver who thrives on creating user-friendly web experiences.
+
+EXPERIENCE
+
+WebFlow Agency – Junior Web Developer  
+Sep 2023 – Present  
+• Developed responsive websites using HTML5, CSS3, and JavaScript  
+• Assisted in building web components in React  
+• Participated in client meetings and gathered UX/UI feedback  
+• Maintained website performance and accessibility standards
+
+Freelance – Web Design Projects  
+Jan 2022 – Aug 2022  
+• Designed and deployed 3 personal portfolio websites for clients  
+• Used Figma to prototype layouts and gather user feedback  
+• Hosted websites on Netlify and managed GitHub repos  
+
+QUALIFICATIONS:
+Code First Girls: Diploma in Full-Stack Web Development (2024)  
+Covered: HTML, CSS, JavaScript, Node.js, GitHub
+
+TECHNICAL SKILLS
+
+HTML (Intermediate), CSS (Intermediate), JavaScript (Proficient), React (Beginner), Figma
+Languages: English (Native), German (Native)
